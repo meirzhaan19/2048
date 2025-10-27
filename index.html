@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2048 — Головоломка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>2048</h1>
+            <div class="score-container">
+                <div class="score">
+                    <span>Счёт:</span>
+                    <strong id="score">0</strong>
+                </div>
+                <div class="best-score">
+                    <span>Рекорд:</span>
+                    <strong id="best">0</strong>
+                </div>
+            </div>
+        </header>
+
+        <div class="controls">
+            <button id="newGameBtn">Новая игра</button>
+            <button id="soundBtn">🔊 Звук: Вкл</button>
+        </div>
+
+        <div class="game-board" id="game-board">
+            <!-- Плитки будут создаваться динамически через JS -->
+        </div>
+
+        <footer>
+            <p>Создано для учебного проекта по фронтенду.  
+            <br>Разработчик: <strong>Мейіржан</strong></p>
+        </footer>
+    </div>
+
+    <!-- Звуки -->
+    <audio id="moveSound" src="sounds/move.mp3" preload="auto"></audio>
+    <audio id="mergeSound" src="sounds/merge.mp3" preload="auto"></audio>
+    <audio id="winSound" src="sounds/win.mp3" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
